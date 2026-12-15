@@ -22,9 +22,5 @@ Before making this repository public on GitHub:
 
 5. Confirm you own or have permission to publish all images in `assets/`.
 
-6. Keep:
-   - `LICENSE`
-   - `COMMERCIAL-LICENSING.md`
-   - `README.md`
-
-The public release is **source-available for non-commercial use**, not OSI open source.
+6. Check the licensing scope in `COMMERCIAL-LICENSING.md`. Keep `LICENSE`, `NOTICE` and `LICENSE-MEDIA.txt` in the repository.
+7. For a software-only distribution use `python3 build_source.py` in a clean, reviewed checkout. Inspect the archive before publishing. The builder does not scan source text for secrets.

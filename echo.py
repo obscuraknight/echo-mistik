@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Anonimos Web
 """
-echo_demo.py - Complete Echo (Cyberpunk UI + All Features)
+Echo v0.2.0 — local companion web application
 """
 
 from flask import Flask, request, jsonify, Response

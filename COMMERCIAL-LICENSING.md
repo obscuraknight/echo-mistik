@@ -1,20 +1,15 @@
-# Commercial Licensing
+# Echo licensing from v0.2.0
 
-Commercial use of Echo is **not permitted** under the public non-commercial license.
+## Software
 
-Commercial rights are reserved by:
+Copyright 2026 Anonimos Web
 
-**Anonimos Web**
+The Echo software, including `echo.py` and its embedded UI and SVG fallback, the dependency list, build scripts, tests and accompanying plain-text guides, is licensed under the [Apache License, Version 2.0](LICENSE). You may use it commercially under those terms. A separate commercial agreement is unnecessary for that software. Retain the license, applicable notices and change notices as required by the license.
 
-A separate written commercial license is required for uses such as:
+## Separate media and reports
 
-- selling Echo or derivative works
-- offering paid hosted access
-- integrating Echo into a commercial software product
-- monetizing redistributed or modified versions
-- using Echo as the basis of a commercial competing service
-- any other use intended for commercial advantage or monetary compensation
+`echo.jpg`, `echo.gif`, the contents of `assets/`, `Mistik_Architecture_Report.pdf` and the PDFs in `docs/` remain under [PolyForm Noncommercial 1.0.0](LICENSE-MEDIA.txt). Commercial use of these materials requires separate permission from the rights holder. Omit them or supply your own materials for a commercial distribution.
 
-The public repository is provided for permitted non-commercial use, inspection, experimentation, learning, and community discussion.
+## Boundaries
 
-For commercial licensing, partnerships, or authorized paid use, contact the project creator through the project's official communication channel.
+Dependencies and external services have their own terms. Apache 2.0 does not grant general permission to use project trademarks. The private Mistik application and its data are outside this distribution. Prior release archives retain their original notices. This change starts with Echo v0.2.0.
